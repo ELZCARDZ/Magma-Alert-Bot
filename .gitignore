@@ -1,0 +1,32 @@
+# Logs
+*.log
+!bot.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables file - contains sensitive information
+.env
