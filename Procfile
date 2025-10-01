@@ -1,0 +1,1 @@
+web: python magma_signal.py
