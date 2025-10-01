@@ -1,1 +1,1 @@
-web: python magma_signal.py
+web: gunicorn app:app

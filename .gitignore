@@ -28,5 +28,5 @@ ENV/
 *.swp
 *.swo
 
-# DO NOT ignore .env file as we want to include it in the repository
-#.env
+# Environment variables file - contains sensitive information
+.env
