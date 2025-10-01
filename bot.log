@@ -1,0 +1,485 @@
+2025-10-01 06:34:11,786 - pokemon-restock-bot - INFO - Starting Pokemon Center Restock Monitor
+2025-10-01 06:34:13,624 - pokemon-restock-bot - INFO - Found 0 products in TCG category
+2025-10-01 06:34:20,616 - pokemon-restock-bot - ERROR - Failed to fetch https://www.pokemoncenter.com/pokemon-pins: Status 403
+2025-10-01 06:34:26,301 - pokemon-restock-bot - INFO - Found 0 products in Plush category
+2025-10-01 06:34:31,303 - pokemon-restock-bot - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 06:34:31,304 - pokemon-restock-bot - INFO - Checking for restocks...
+2025-10-01 06:34:31,304 - pokemon-restock-bot - INFO - Checking TCG category
+2025-10-01 06:34:31,985 - pokemon-restock-bot - INFO - Found 0 products in TCG category
+2025-10-01 06:34:36,989 - pokemon-restock-bot - INFO - Checking Pins category
+2025-10-01 06:34:38,265 - pokemon-restock-bot - ERROR - Failed to fetch https://www.pokemoncenter.com/pokemon-pins: Status 403
+2025-10-01 06:34:43,267 - pokemon-restock-bot - INFO - Checking Plush category
+2025-10-01 06:34:44,006 - pokemon-restock-bot - INFO - Found 0 products in Plush category
+2025-10-01 06:34:49,007 - pokemon-restock-bot - INFO - Sleeping for 300 seconds before next check
+2025-10-01 06:35:24,036 - pokemon-restock-bot - INFO - Bot stopped by user
+2025-10-01 06:45:22,167 - pokemon-restock-bot - INFO - Starting Pokemon Center Restock Monitor
+2025-10-01 06:45:22,167 - pokemon-restock-bot - INFO - Sending initial status notification
+2025-10-01 06:45:23,056 - pokemon-restock-bot - INFO - Found 0 products in TCG category
+2025-10-01 06:45:30,472 - pokemon-restock-bot - ERROR - Failed to fetch https://www.pokemoncenter.com/pokemon-pins: Status 403
+2025-10-01 06:45:36,311 - pokemon-restock-bot - INFO - Found 0 products in Plush category
+2025-10-01 06:45:41,313 - pokemon-restock-bot - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 06:45:42,400 - pokemon-restock-bot - INFO - Successfully sent status notification
+2025-10-01 06:45:42,402 - pokemon-restock-bot - INFO - Checking for restocks...
+2025-10-01 06:45:42,402 - pokemon-restock-bot - INFO - Checking TCG category
+2025-10-01 06:45:43,094 - pokemon-restock-bot - INFO - Found 0 products in TCG category
+2025-10-01 06:45:48,097 - pokemon-restock-bot - INFO - Checking Pins category
+2025-10-01 06:45:49,407 - pokemon-restock-bot - ERROR - Failed to fetch https://www.pokemoncenter.com/pokemon-pins: Status 403
+2025-10-01 06:45:54,409 - pokemon-restock-bot - INFO - Checking Plush category
+2025-10-01 06:45:55,151 - pokemon-restock-bot - INFO - Found 0 products in Plush category
+2025-10-01 06:46:00,153 - pokemon-restock-bot - INFO - Sleeping for 300 seconds before next check
+2025-10-01 06:51:00,154 - pokemon-restock-bot - INFO - Checking for restocks...
+2025-10-01 06:51:00,154 - pokemon-restock-bot - INFO - Checking TCG category
+2025-10-01 06:51:01,118 - pokemon-restock-bot - INFO - Found 0 products in TCG category
+2025-10-01 06:51:06,121 - pokemon-restock-bot - INFO - Checking Pins category
+2025-10-01 06:51:07,916 - pokemon-restock-bot - ERROR - Failed to fetch https://www.pokemoncenter.com/pokemon-pins: Status 403
+2025-10-01 06:51:12,919 - pokemon-restock-bot - INFO - Checking Plush category
+2025-10-01 06:51:13,811 - pokemon-restock-bot - INFO - Found 0 products in Plush category
+2025-10-01 06:51:18,814 - pokemon-restock-bot - INFO - Sleeping for 300 seconds before next check
+2025-10-01 06:52:08,765 - pokemon-restock-bot - INFO - Bot stopped by user
+2025-10-01 06:52:09,965 - pokemon-restock-bot - INFO - Successfully sent status notification
+2025-10-01 06:52:12,339 - pokemon-restock-bot - INFO - Starting Pokemon Center Restock Monitor
+2025-10-01 06:52:12,339 - pokemon-restock-bot - INFO - Sending initial status notification
+2025-10-01 06:52:13,087 - pokemon-restock-bot - INFO - Found 0 products in TCG category
+2025-10-01 06:52:22,389 - magma-signal - INFO - Starting Magma Signal - Pokemon Center Restock Monitor
+2025-10-01 06:52:22,389 - magma-signal - INFO - Sending initial status notification
+2025-10-01 06:52:22,394 - magma-signal - INFO - Starting HTTP server on port 8080
+2025-10-01 06:52:23,066 - magma-signal - INFO - Found 0 products in TCG category
+2025-10-01 06:52:28,744 - magma-signal - INFO - Found 0 products in Pins category
+2025-10-01 06:52:34,422 - magma-signal - INFO - Found 0 products in Plush category
+2025-10-01 06:52:39,423 - magma-signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 06:52:40,518 - magma-signal - INFO - Successfully sent status notification
+2025-10-01 06:52:40,519 - magma-signal - INFO - Checking for restocks...
+2025-10-01 06:52:40,520 - magma-signal - INFO - Checking TCG category
+2025-10-01 06:52:41,179 - magma-signal - INFO - Found 0 products in TCG category
+2025-10-01 06:52:46,181 - magma-signal - INFO - Checking Pins category
+2025-10-01 06:52:47,743 - magma-signal - INFO - Found 0 products in Pins category
+2025-10-01 06:52:52,744 - magma-signal - INFO - Checking Plush category
+2025-10-01 06:52:53,468 - magma-signal - INFO - Found 0 products in Plush category
+2025-10-01 06:52:56,434 - magma-signal - INFO - Bot stopped by user
+2025-10-01 06:52:57,458 - magma-signal - INFO - Successfully sent status notification
+2025-10-01 07:11:14,247 - magma-signal - INFO - Starting Magma Signal - Pokemon Center Restock Monitor
+2025-10-01 07:11:15,329 - magma-signal - INFO - Successfully sent status notification
+2025-10-01 07:11:15,330 - magma-signal - INFO - Starting restock check task
+2025-10-01 07:11:17,196 - magma-signal - INFO - Found 0 products in TCG category
+2025-10-01 07:11:22,887 - magma-signal - INFO - Found 0 products in Pins category
+2025-10-01 07:11:28,584 - magma-signal - INFO - Found 0 products in Plush category
+2025-10-01 07:11:33,586 - magma-signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 07:11:33,587 - magma-signal - INFO - Checking TCG category
+2025-10-01 07:11:34,248 - magma-signal - INFO - Found 0 products in TCG category
+2025-10-01 07:11:39,249 - magma-signal - INFO - Checking Pins category
+2025-10-01 07:11:39,925 - magma-signal - INFO - Found 0 products in Pins category
+2025-10-01 07:11:44,926 - magma-signal - INFO - Checking Plush category
+2025-10-01 07:11:45,596 - magma-signal - INFO - Found 0 products in Plush category
+2025-10-01 07:11:50,598 - magma-signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 07:14:20,053 - magma-signal - INFO - Bot stopped by user
+2025-10-01 07:24:30,995 - magma-signal - INFO - Starting Magma Signal - Pokemon Center Restock Monitor
+2025-10-01 07:24:32,206 - magma-signal - INFO - Successfully sent status notification
+2025-10-01 07:24:33,303 - magma-signal - INFO - Successfully sent status notification
+2025-10-01 07:24:33,303 - magma-signal - INFO - Starting restock check task
+2025-10-01 07:24:34,128 - magma-signal - INFO - Found 0 products in TCG category
+2025-10-01 07:24:39,827 - magma-signal - INFO - Found 0 products in Pins category
+2025-10-01 07:24:45,503 - magma-signal - INFO - Found 0 products in Plush category
+2025-10-01 07:24:50,504 - magma-signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 07:24:50,504 - magma-signal - INFO - Checking TCG category
+2025-10-01 07:24:51,201 - magma-signal - INFO - Found 0 products in TCG category
+2025-10-01 07:24:56,204 - magma-signal - INFO - Checking Pins category
+2025-10-01 07:24:56,916 - magma-signal - INFO - Found 0 products in Pins category
+2025-10-01 07:25:01,917 - magma-signal - INFO - Checking Plush category
+2025-10-01 07:25:02,598 - magma-signal - INFO - Found 0 products in Plush category
+2025-10-01 07:25:07,600 - magma-signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 07:30:07,601 - magma-signal - INFO - Checking TCG category
+2025-10-01 07:30:09,385 - magma-signal - INFO - Found 0 products in TCG category
+2025-10-01 07:30:14,386 - magma-signal - INFO - Checking Pins category
+2025-10-01 07:30:15,061 - magma-signal - INFO - Found 0 products in Pins category
+2025-10-01 07:30:20,064 - magma-signal - INFO - Checking Plush category
+2025-10-01 07:30:20,831 - magma-signal - INFO - Found 0 products in Plush category
+2025-10-01 07:30:25,833 - magma-signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 07:30:56,271 - magma-signal - INFO - Bot stopped by user
+2025-10-01 07:50:15,636 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 07:50:15,637 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 07:50:15,638 - discord.client - INFO - logging in using static token
+2025-10-01 07:50:18,221 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 897a6faa17cd8b94afae7cfad26c02ae).
+2025-10-01 07:50:20,234 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 07:50:20,234 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 07:50:20,234 - magma_signal - INFO - Starting restock check task
+2025-10-01 07:50:20,235 - magma_signal - ERROR - Error scraping TCG category: Invalid URL '/category/trading-card-game': No scheme supplied. Perhaps you meant https:///category/trading-card-game?
+2025-10-01 07:50:20,235 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 07:50:25,235 - magma_signal - ERROR - Error scraping Pins category: Invalid URL '/category/pins': No scheme supplied. Perhaps you meant https:///category/pins?
+2025-10-01 07:50:25,235 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 07:50:30,251 - magma_signal - ERROR - Error scraping Plush category: Invalid URL '/category/plush': No scheme supplied. Perhaps you meant https:///category/plush?
+2025-10-01 07:50:30,251 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 07:50:35,271 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 07:50:35,271 - magma_signal - INFO - Checking TCG category
+2025-10-01 07:50:35,272 - magma_signal - ERROR - Error scraping TCG category: Invalid URL '/category/trading-card-game': No scheme supplied. Perhaps you meant https:///category/trading-card-game?
+2025-10-01 07:50:35,272 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 07:50:40,287 - magma_signal - INFO - Checking Pins category
+2025-10-01 07:50:40,287 - magma_signal - ERROR - Error scraping Pins category: Invalid URL '/category/pins': No scheme supplied. Perhaps you meant https:///category/pins?
+2025-10-01 07:50:40,288 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 07:50:45,298 - magma_signal - INFO - Checking Plush category
+2025-10-01 07:50:45,298 - magma_signal - ERROR - Error scraping Plush category: Invalid URL '/category/plush': No scheme supplied. Perhaps you meant https:///category/plush?
+2025-10-01 07:50:45,299 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 07:50:50,311 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 07:51:49,780 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 07:51:49,780 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 07:51:49,781 - discord.client - INFO - logging in using static token
+2025-10-01 07:51:52,700 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 21c4b810b52bfc33aa216a895d00e636).
+2025-10-01 07:51:54,722 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 07:51:54,722 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 07:51:54,723 - magma_signal - INFO - Starting restock check task
+2025-10-01 07:51:55,891 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 07:52:01,607 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 07:52:07,513 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 07:52:12,524 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 07:52:12,524 - magma_signal - INFO - Checking TCG category
+2025-10-01 07:52:13,201 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 07:52:18,203 - magma_signal - INFO - Checking Pins category
+2025-10-01 07:52:18,861 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 07:52:23,868 - magma_signal - INFO - Checking Plush category
+2025-10-01 07:52:24,542 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 07:52:29,552 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 07:53:29,554 - magma_signal - INFO - Checking TCG category
+2025-10-01 07:53:30,394 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 07:57:16,045 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 07:57:16,046 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 07:57:16,046 - discord.client - INFO - logging in using static token
+2025-10-01 07:57:18,761 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 65cca71106b62071908c604448500678).
+2025-10-01 07:57:20,784 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 07:57:20,784 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 07:57:21,419 - magma_signal - INFO - Synced 1 command(s)
+2025-10-01 07:57:21,420 - magma_signal - INFO - Starting restock check task
+2025-10-01 07:57:22,256 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 07:57:27,941 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 07:57:33,654 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 07:57:38,658 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 07:57:38,658 - magma_signal - INFO - Checking TCG category
+2025-10-01 07:57:39,392 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 07:57:44,402 - magma_signal - INFO - Checking Pins category
+2025-10-01 07:57:45,116 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 07:57:50,136 - magma_signal - INFO - Checking Plush category
+2025-10-01 07:57:50,836 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 07:57:55,839 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 07:58:55,844 - magma_signal - INFO - Checking TCG category
+2025-10-01 07:58:56,574 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 07:59:01,580 - magma_signal - INFO - Checking Pins category
+2025-10-01 07:59:02,498 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 07:59:07,514 - magma_signal - INFO - Checking Plush category
+2025-10-01 07:59:08,249 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 07:59:13,257 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:00:13,264 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:00:14,043 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:00:19,048 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:00:19,779 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:00:24,781 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:00:25,493 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:00:30,503 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:01:30,518 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:01:31,246 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:01:36,249 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:01:36,971 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:01:41,976 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:01:42,694 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:01:47,699 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:02:47,695 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:02:48,549 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:02:53,561 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:02:54,262 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:02:59,274 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:02:59,977 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:03:04,989 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:04:04,996 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:04:05,786 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:04:10,792 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:04:11,714 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:04:16,718 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:04:17,554 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:04:22,559 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:05:22,555 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:05:23,463 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:05:28,480 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:05:29,230 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:05:34,222 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:05:34,933 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:05:39,948 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:06:39,951 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:06:40,687 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:06:45,691 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:06:46,476 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:06:51,482 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:06:52,220 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:06:57,227 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:07:57,224 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:07:58,297 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:08:03,311 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:08:04,030 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:08:09,034 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:08:09,773 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:08:14,777 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:09:14,783 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:09:15,533 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:09:20,549 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:09:21,267 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:09:26,281 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:09:27,001 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:09:32,009 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:10:32,017 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:10:32,754 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:10:37,764 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:10:38,513 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:10:43,526 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:10:44,228 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:10:49,238 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:11:27,887 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 08:11:27,887 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 08:11:27,888 - discord.client - INFO - logging in using static token
+2025-10-01 08:11:30,605 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 3f9b6525fffdea4da04500861e4a8db5).
+2025-10-01 08:11:32,617 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 08:11:32,617 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 08:11:33,404 - magma_signal - INFO - Synced 1 command(s)
+2025-10-01 08:11:33,405 - magma_signal - INFO - Starting restock check task
+2025-10-01 08:11:34,133 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:11:39,863 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:11:45,538 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:11:50,545 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 08:11:50,546 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:11:51,291 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:11:56,298 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:11:56,994 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:12:01,993 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:12:02,651 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:12:07,659 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:13:07,670 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:13:08,648 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:13:13,649 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:13:14,358 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:13:19,366 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:13:20,035 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:13:25,050 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:14:25,058 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:14:25,784 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:14:30,788 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:14:31,449 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:14:36,477 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:14:37,172 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:14:42,175 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:15:42,171 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:15:42,912 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:15:47,932 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:15:48,612 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:15:53,624 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:15:54,314 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:15:59,321 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:16:59,329 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:17:00,057 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:17:05,059 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:17:05,789 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:17:10,798 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:17:11,469 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:17:16,477 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:18:16,476 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:18:17,335 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:18:22,343 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:18:23,134 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:18:28,131 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:18:29,030 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:18:34,037 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:19:34,039 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:19:34,763 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:19:39,775 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:19:40,473 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:19:45,487 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:19:46,177 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:19:51,183 - magma_signal - ERROR - Error in check_restocks_task: name 'last_command' is not defined
+2025-10-01 08:20:31,107 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 08:20:31,108 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 08:20:31,109 - discord.client - INFO - logging in using static token
+2025-10-01 08:20:33,997 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 5d5545e02d11bff3269cc909aa0ae68c).
+2025-10-01 08:20:36,024 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 08:20:36,024 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 08:20:36,517 - magma_signal - INFO - Synced 1 command(s)
+2025-10-01 08:20:36,518 - magma_signal - INFO - Starting restock check task
+2025-10-01 08:20:37,253 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:20:42,916 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:20:48,624 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:20:49,670 - magma_signal - INFO - Slash status command received from elzcardz
+2025-10-01 08:20:50,377 - magma_signal - INFO - Status notification sent
+2025-10-01 08:20:53,649 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 08:20:53,649 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:20:54,336 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:20:59,351 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:21:00,056 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:21:05,056 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:21:05,708 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:21:10,710 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 08:24:23,877 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 08:24:23,878 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 08:24:23,879 - discord.client - INFO - logging in using static token
+2025-10-01 08:24:26,373 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: aa706a0d42b122f8809ae527a869ffc3).
+2025-10-01 08:24:28,390 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 08:24:28,390 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 08:24:28,897 - magma_signal - INFO - Synced 1 command(s)
+2025-10-01 08:24:28,898 - magma_signal - INFO - Starting restock check task
+2025-10-01 08:24:29,911 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:24:35,591 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:24:41,326 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:24:46,339 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 08:24:46,339 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:24:47,001 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:24:52,006 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:24:52,692 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:24:57,704 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:24:58,415 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:25:03,424 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 08:30:03,436 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:30:05,056 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:30:10,071 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:30:10,740 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:30:15,744 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:30:16,414 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:30:22,334 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 08:30:22,335 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 08:35:22,335 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:35:23,186 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:35:28,192 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:35:28,876 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:35:33,892 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:35:34,601 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:35:40,480 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 08:35:40,481 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 08:40:40,478 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:40:42,473 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:40:47,476 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:40:48,417 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:40:53,421 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:40:54,128 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:41:00,074 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 08:41:00,075 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 08:46:00,075 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:46:01,869 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:46:06,874 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:46:07,534 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:46:12,540 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:46:13,225 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:46:19,262 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 08:46:19,263 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 08:51:19,274 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:51:20,139 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:51:25,150 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:51:25,836 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:51:30,838 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:51:31,516 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:51:37,417 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 08:51:37,418 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 08:56:37,416 - magma_signal - INFO - Checking TCG category
+2025-10-01 08:56:38,369 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 08:56:43,371 - magma_signal - INFO - Checking Pins category
+2025-10-01 08:56:44,038 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 08:56:46,977 - magma_signal - INFO - Slash status command received from elzcardz
+2025-10-01 08:56:47,889 - magma_signal - INFO - Status notification sent
+2025-10-01 08:56:49,037 - magma_signal - INFO - Checking Plush category
+2025-10-01 08:56:49,792 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 08:56:56,575 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 08:56:56,576 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 09:01:56,579 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:01:57,448 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:02:02,452 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:02:03,156 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:02:08,176 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:02:08,867 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:02:14,789 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 09:02:14,790 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 09:03:54,324 - magma_signal - INFO - Slash status command received from elzcardz
+2025-10-01 09:03:55,275 - magma_signal - INFO - Status notification sent
+2025-10-01 09:07:14,798 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:07:16,483 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:07:21,496 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:07:22,196 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:07:27,199 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:07:27,921 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:07:33,816 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 09:07:33,817 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 09:12:33,831 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:12:34,926 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:12:39,936 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:12:40,669 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:12:45,676 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:12:46,435 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:12:52,463 - magma_signal - INFO - Status notification sent to channel ID: 1422649546839949464
+2025-10-01 09:12:52,464 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 09:16:01,797 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 09:16:01,798 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 09:16:01,799 - discord.client - INFO - logging in using static token
+2025-10-01 09:16:04,426 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 1d856d54ff9b0fdc53d9c380336d36fc).
+2025-10-01 09:16:06,441 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 09:16:06,442 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 09:16:06,904 - magma_signal - INFO - Synced 1 command(s)
+2025-10-01 09:16:06,904 - magma_signal - INFO - Starting restock check task
+2025-10-01 09:16:07,632 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:16:13,327 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:16:19,029 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:16:24,036 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 09:16:24,036 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:16:24,699 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:16:29,711 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:16:30,405 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:16:35,423 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:16:36,141 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:16:41,155 - magma_signal - INFO - Sleeping for 300 seconds before next check
+2025-10-01 09:17:27,037 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 09:17:27,038 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 09:17:27,039 - discord.client - INFO - logging in using static token
+2025-10-01 09:17:29,565 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: e9856f30de371035d34c0a550378b879).
+2025-10-01 09:17:31,587 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 09:17:31,587 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 09:17:32,066 - magma_signal - INFO - Synced 1 command(s)
+2025-10-01 09:17:32,066 - magma_signal - INFO - Starting restock check task
+2025-10-01 09:17:32,814 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:17:39,470 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:17:45,140 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:17:50,151 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 09:17:50,151 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:17:50,816 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:17:55,827 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:17:56,494 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:18:01,497 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:18:02,171 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:18:07,186 - magma_signal - INFO - Checking again in 300 seconds
+2025-10-01 09:19:07,470 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-01 09:19:07,470 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-01 09:19:07,471 - discord.client - INFO - logging in using static token
+2025-10-01 09:19:10,302 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ae0e0db285b1f296999dfb6a2d4763d1).
+2025-10-01 09:19:12,316 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-01 09:19:12,316 - magma_signal - INFO - Starting restock checker task...
+2025-10-01 09:19:12,876 - magma_signal - INFO - Synced 1 command(s)
+2025-10-01 09:19:12,877 - magma_signal - INFO - Starting restock check task
+2025-10-01 09:19:14,382 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:19:20,101 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:19:25,780 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:19:30,786 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-01 09:19:30,787 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:19:31,440 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:19:36,446 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:19:37,126 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:19:42,133 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:19:42,796 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:19:47,801 - magma_signal - INFO - Checking again in 300 seconds
+2025-10-01 09:24:47,824 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:24:49,526 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:24:54,529 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:24:55,229 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:25:00,237 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:25:00,929 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:25:05,930 - magma_signal - INFO - Checking again in 300 seconds
+2025-10-01 09:30:05,935 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:30:08,587 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:30:13,595 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:30:14,350 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:30:19,365 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:30:20,077 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:30:25,085 - magma_signal - INFO - Checking again in 300 seconds
+2025-10-01 09:35:25,089 - magma_signal - INFO - Checking TCG category
+2025-10-01 09:35:25,939 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-01 09:35:30,946 - magma_signal - INFO - Checking Pins category
+2025-10-01 09:35:31,753 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-01 09:35:36,758 - magma_signal - INFO - Checking Plush category
+2025-10-01 09:35:37,498 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-01 09:35:42,508 - magma_signal - INFO - Checking again in 300 seconds
