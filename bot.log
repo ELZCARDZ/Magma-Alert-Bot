@@ -483,3 +483,24 @@
 2025-10-01 09:35:36,758 - magma_signal - INFO - Checking Plush category
 2025-10-01 09:35:37,498 - magma_signal - INFO - Found 0 products in Plush category
 2025-10-01 09:35:42,508 - magma_signal - INFO - Checking again in 300 seconds
+2025-10-09 20:54:22,183 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 20:54:22,185 - magma_signal - INFO - Starting Magma Signal Discord Bot
+2025-10-09 20:54:22,189 - discord.client - INFO - logging in using static token
+2025-10-09 20:54:25,467 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ddaacbb06d877ff16f20176c38693f53).
+2025-10-09 20:54:27,478 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-09 20:54:27,479 - magma_signal - INFO - Starting restock checker task...
+2025-10-09 20:54:27,980 - magma_signal - INFO - Synced 1 command(s)
+2025-10-09 20:54:27,980 - magma_signal - INFO - Starting restock check task
+2025-10-09 20:54:29,677 - magma_signal - INFO - Checking special releases section for TCG products
+2025-10-09 20:54:31,202 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-09 20:54:37,739 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-09 20:54:44,737 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-09 20:54:49,753 - magma_signal - INFO - Initial product check complete. Monitoring 3 categories.
+2025-10-09 20:54:49,754 - magma_signal - INFO - Checking TCG category
+2025-10-09 20:54:51,310 - magma_signal - INFO - Checking special releases section for TCG products
+2025-10-09 20:54:52,798 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-09 20:54:57,806 - magma_signal - INFO - Checking Pins category
+2025-10-09 20:55:02,346 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-09 20:55:07,347 - magma_signal - INFO - Checking Plush category
+2025-10-09 20:55:09,449 - magma_signal - INFO - Found 0 products in Plush category
+2025-10-09 20:55:14,464 - magma_signal - INFO - Checking again in 300 seconds
