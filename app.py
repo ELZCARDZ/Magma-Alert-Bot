@@ -38,9 +38,8 @@ def status():
     return jsonify({
         "bot_status": bot_status["status"],
         "uptime_seconds": uptime,
-        "last_check": bot_status["last_check"],
-        "categories_monitored": ["TCG", "Pins", "Plush"],
-        "check_interval": os.getenv('CHECK_INTERVAL', 300)
+        "last_check": bot_status.get("last_check"),
+        "version": "1.0.0"
     })
 
 def start_bot():
@@ -58,8 +57,8 @@ if __name__ == '__main__':
     bot_thread = threading.Thread(target=start_bot, daemon=True)
     bot_thread.start()
     
-    # Get port from environment variable (Railway sets this)
+    # Start Flask server
     port = int(os.environ.get('PORT', 8080))
     
-    # Start Flask app
+    # Run Flask app
     app.run(host='0.0.0.0', port=port, debug=False)
