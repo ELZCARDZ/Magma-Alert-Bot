@@ -1,0 +1,5 @@
+2025-10-09 00:57:43,094 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 00:57:43,098 - magma_signal - INFO - Found potential TCG box product: Special Delivery Box
+2025-10-09 00:57:43,101 - magma_signal - INFO - Checking special releases section for TCG products
+2025-10-09 00:57:43,101 - magma_signal - INFO - Found potential TCG box product: Special Delivery Box
+2025-10-09 00:57:43,101 - magma_signal - INFO - Found 1 products in TCG category

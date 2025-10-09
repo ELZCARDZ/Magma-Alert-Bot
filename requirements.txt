@@ -2,6 +2,10 @@ discord.py==2.3.2
 requests==2.31.0
 beautifulsoup4==4.12.2
 python-dotenv==1.0.0
+<<<<<<< HEAD
 aiohttp>=3.8.0
 gunicorn==21.2.0
 Flask==2.3.3
+=======
+aiohttp>=3.8.0
+>>>>>>> 8ad7c51ad7d7a26f193165d5df5072e242fd5ec9

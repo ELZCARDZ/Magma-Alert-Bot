@@ -38,9 +38,9 @@ bot = commands.Bot(command_prefix='!', intents=intents)
 # Pokemon Center URLs
 POKEMON_CENTER_BASE_URL = "https://www.pokemoncenter.com"
 CATEGORY_URLS = {
-    "TCG": "https://www.pokemoncenter.com/category/trading-card-game",
-    "Pins": "https://www.pokemoncenter.com/category/pins",
-    "Plush": "https://www.pokemoncenter.com/category/plush"
+    "TCG": f"{POKEMON_CENTER_BASE_URL}/category/trading-card-game",
+    "Pins": f"{POKEMON_CENTER_BASE_URL}/category/pins",
+    "Plush": f"{POKEMON_CENTER_BASE_URL}/category/plush"
 }
 
 # User Agent for web requests
@@ -245,6 +245,7 @@ def get_products(category_name):
     }
     
     try:
+        # First check the main category page
         response = requests.get(url, headers=headers)
         if response.status_code != 200:
             logger.error(f"Failed to fetch {url}: Status {response.status_code}")
@@ -256,41 +257,93 @@ def get_products(category_name):
         # Find all product items on the page
         product_items = soup.select('.product-item')
         
-        for item in product_items:
+        # Process products from main category page
+        products = process_product_items(product_items, products, category_name)
+        
+        # Check for pagination and scan additional pages if present
+        pagination = soup.select('.pagination a')
+        if pagination:
+            logger.info(f"Found pagination in {category_name} category, checking additional pages")
+            # Get the last page number
             try:
-                # Extract product details
-                product_id = extract_product_id(item)
-                if not product_id:
-                    continue
-                    
-                product_name = extract_product_name(item)
-                product_url = extract_product_url(item)
-                product_price = extract_product_price(item)
-                product_image = extract_product_image(item)
-                in_stock = check_in_stock(item)
-                sku = extract_sku(item)
-                
-                # Create product dictionary
-                products[product_id] = {
-                    'id': product_id,
-                    'name': product_name,
-                    'url': product_url,
-                    'price': product_price,
-                    'image_url': product_image,
-                    'in_stock': in_stock,
-                    'category': category_name,
-                    'sku': sku
-                }
-                
+                page_numbers = [int(a.text.strip()) for a in pagination if a.text.strip().isdigit()]
+                if page_numbers:
+                    max_page = max(page_numbers)
+                    # Check pages 2 to max_page
+                    for page in range(2, min(max_page + 1, 4)):  # Limit to first 3 pages to avoid too many requests
+                        page_url = f"{url}?page={page}"
+                        logger.info(f"Checking page {page} of {category_name}")
+                        page_response = requests.get(page_url, headers=headers)
+                        if page_response.status_code == 200:
+                            page_soup = BeautifulSoup(page_response.text, 'html.parser')
+                            page_items = page_soup.select('.product-item')
+                            products = process_product_items(page_items, products, category_name)
+                        # Avoid rate limiting
+                        time.sleep(1)
             except Exception as e:
-                logger.error(f"Error processing product item: {e}")
-                continue
+                logger.error(f"Error processing pagination: {e}")
+        
+        # Also check for featured items or special releases that might not be in the main category listing
+        if category_name == "TCG":
+            special_url = f"{POKEMON_CENTER_BASE_URL}/category/special-releases"
+            try:
+                logger.info("Checking special releases section for TCG products")
+                special_response = requests.get(special_url, headers=headers)
+                if special_response.status_code == 200:
+                    special_soup = BeautifulSoup(special_response.text, 'html.parser')
+                    special_items = special_soup.select('.product-item')
+                    products = process_product_items(special_items, products, category_name)
+            except Exception as e:
+                logger.error(f"Error checking special releases: {e}")
                 
     except Exception as e:
         logger.error(f"Error scraping {category_name} category: {e}")
         
     logger.info(f"Found {len(products)} products in {category_name} category")
     return products
+
+def process_product_items(items, products_dict, category_name):
+    """Process a list of product items and add them to the products dictionary"""
+    for item in items:
+        try:
+            # Extract product details
+            product_id = extract_product_id(item)
+            if not product_id:
+                continue
+                
+            product_name = extract_product_name(item)
+            
+            # Skip if already processed
+            if product_id in products_dict:
+                continue
+                
+            # Check if this is a TCG product (for special releases section)
+            if category_name == "TCG" and "box" in product_name.lower():
+                logger.info(f"Found potential TCG box product: {product_name}")
+                
+            product_url = extract_product_url(item)
+            product_price = extract_product_price(item)
+            product_image = extract_product_image(item)
+            in_stock = check_in_stock(item)
+            sku = extract_sku(item)
+            
+            # Create product dictionary
+            products_dict[product_id] = {
+                'id': product_id,
+                'name': product_name,
+                'url': product_url,
+                'price': product_price,
+                'image_url': product_image,
+                'in_stock': in_stock,
+                'category': category_name,
+                'sku': sku
+            }
+            
+        except Exception as e:
+            logger.error(f"Error processing product item: {e}")
+            continue
+    
+    return products_dict
 
 def extract_product_id(item):
     """Extract product ID from item"""
