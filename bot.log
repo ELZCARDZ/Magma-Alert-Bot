@@ -504,3 +504,27 @@
 2025-10-09 20:55:07,347 - magma_signal - INFO - Checking Plush category
 2025-10-09 20:55:09,449 - magma_signal - INFO - Found 0 products in Plush category
 2025-10-09 20:55:14,464 - magma_signal - INFO - Checking again in 300 seconds
+2025-10-09 21:13:03,240 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 21:13:03,241 - discord.client - INFO - logging in using static token
+2025-10-09 21:13:05,806 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 998794f25b12196d2f5a9839e51ab968).
+2025-10-09 21:13:07,825 - magma_signal - INFO - Logged in as Magma Signal
+2025-10-09 21:13:07,825 - magma_signal - INFO - Starting restock checker task...
+2025-10-09 21:13:08,704 - magma_signal - INFO - Synced 1 command(s)
+2025-10-09 21:13:10,323 - magma_signal - INFO - Checking special releases section for TCG products
+2025-10-09 21:13:11,583 - magma_signal - INFO - Found 0 products in TCG category
+2025-10-09 21:13:17,776 - magma_signal - INFO - Found 0 products in Pins category
+2025-10-09 21:14:54,792 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 21:14:54,795 - magma_signal - INFO - Starting Magma Signal - Pokemon Center Restock Monitor
+2025-10-09 21:14:54,804 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.13:8080
+2025-10-09 21:14:54,805 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 21:19:32,037 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 21:20:12,834 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-09 21:20:12,838 - discord.client - INFO - logging in using static token
+2025-10-09 21:20:12,860 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.13:8080
+2025-10-09 21:20:12,860 - werkzeug - INFO - [33mPress CTRL+C to quit[0m

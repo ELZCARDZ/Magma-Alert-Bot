@@ -46,11 +46,16 @@ CATEGORY_URLS = {
 # User Agent for web requests
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
 
-# Store for previously seen products
+# Store for previously seen products with timestamps
 previous_products = {}
+product_timestamps = {}  # Track when products were first seen
 
 # Bot start time
 start_time = datetime.datetime.now()
+
+# Notification cooldown to prevent spam (in seconds)
+NOTIFICATION_COOLDOWN = 300  # 5 minutes
+last_notifications = {}  # Track last notification time per product
 
 @bot.event
 async def on_ready():
@@ -89,33 +94,24 @@ async def status_slash(interaction: discord.Interaction):
             await interaction.followup.send("Error generating status report. Check logs.", ephemeral=True)
 
 def format_uptime():
-    """Format the uptime in a human-readable format"""
-    uptime = datetime.datetime.now() - start_time
+    """Format the bot's uptime"""
+    current_time = datetime.datetime.now()
+    uptime = current_time - start_time
+    
     days = uptime.days
     hours, remainder = divmod(uptime.seconds, 3600)
     minutes, seconds = divmod(remainder, 60)
     
-    parts = []
     if days > 0:
-        parts.append(f"{days}d")
-    if hours > 0:
-        parts.append(f"{hours}h")
-    if minutes > 0:
-        parts.append(f"{minutes}m")
-    parts.append(f"{seconds}s")
-    
-    return " ".join(parts)
+        return f"{days}d {hours}h {minutes}m {seconds}s"
+    elif hours > 0:
+        return f"{hours}h {minutes}m {seconds}s"
+    elif minutes > 0:
+        return f"{minutes}m {seconds}s"
+    else:
+        return f"{seconds}s"
 
-# Function to simulate receiving commands (for webhook-based solution)
-def process_webhook_message(message_content):
-    """Process incoming webhook messages for commands"""
-    if message_content.strip().lower() == "!status":
-        # Store the command for processing in the next check cycle
-        last_command["time"] = time.time()
-        last_command["content"] = "!status"
-        logger.info("Received !status command via webhook")
-        return True
-    return False
+
 
 async def send_discord_notification(product, status_type="Restocked"):
     """Send a notification to Discord using bot"""
@@ -440,7 +436,7 @@ def extract_sku(item):
 async def check_restocks_task():
     """Background task to check for restocks"""
     await bot.wait_until_ready()
-    logger.info("Starting restock check task")
+    logger.info("🚀 Starting restock check task")
     
     # Define last_command dictionary
     global last_command
@@ -448,23 +444,21 @@ async def check_restocks_task():
     
     # Initial check to populate previous products
     for category_name in CATEGORY_URLS.keys():
+        logger.info(f"📦 Initial check for {category_name} category")
         previous_products[category_name] = get_products(category_name)
         await asyncio.sleep(5)  # Avoid rate limiting
     
-    logger.info(f"Initial product check complete. Monitoring {len(previous_products)} categories.")
+    logger.info(f"✅ Initial product check complete. Monitoring {len(previous_products)} categories.")
     
     # Main monitoring loop
     last_status_time = time.time()
     status_interval = 3600  # Send status update every 1 hour (3600 seconds)
     
-    # Get notification channel ID from environment
-    notification_channel_id = os.getenv('NOTIFICATION_CHANNEL_ID')
-    
     while not bot.is_closed():
         try:
             # Check each category for restocks
             for category_name, category_url in CATEGORY_URLS.items():
-                logger.info(f"Checking {category_name} category")
+                logger.info(f"🔍 Checking {category_name} category for restocks...")
                 
                 # Get current products
                 current_products = get_products(category_name)
@@ -474,16 +468,27 @@ async def check_restocks_task():
                     previous_products[category_name] = {}
                     
                 # Check for new or restocked items
+                new_products_count = 0
+                restocked_products_count = 0
+                
                 for product_id, product in current_products.items():
                     # New product
                     if product_id not in previous_products[category_name]:
-                        logger.info(f"New product found: {product['name']}")
+                        logger.info(f"🆕 New product found in {category_name}: {product['name']}")
                         await send_discord_notification(product, "New Product")
+                        new_products_count += 1
                     
                     # Restocked product (was out of stock before)
                     elif not previous_products[category_name][product_id]['in_stock'] and product['in_stock']:
-                        logger.info(f"Restocked product found: {product['name']}")
+                        logger.info(f"🔥 Restocked product found in {category_name}: {product['name']}")
                         await send_discord_notification(product, "Restocked")
+                        restocked_products_count += 1
+                
+                # Log summary for this category
+                if new_products_count > 0 or restocked_products_count > 0:
+                    logger.info(f"📊 {category_name} Summary: {new_products_count} new, {restocked_products_count} restocked")
+                else:
+                    logger.info(f"📊 {category_name}: No new or restocked items found")
                 
                 # Update previous products for this category
                 previous_products[category_name] = current_products
@@ -503,59 +508,91 @@ async def check_restocks_task():
                     await send_status_notification()
                     last_command["time"] = None
             
-            logger.info(f"Checking again in {CHECK_INTERVAL} seconds")
+            logger.info(f"⏰ Next check in {CHECK_INTERVAL} seconds")
             await asyncio.sleep(CHECK_INTERVAL)
         except Exception as e:
-            logger.error(f"Error in check_restocks_task: {e}")
+            logger.error(f"❌ Error in check_restocks_task: {e}")
             await asyncio.sleep(60)  # Wait a bit before retrying
 
 async def send_discord_notification(product, status_type="Restocked"):
-    """Send a notification to Discord using bot"""
+    """Send a notification to Discord using bot with cooldown protection"""
+    
+    # Check notification cooldown
+    product_key = f"{product['id']}_{status_type}"
+    current_time = time.time()
+    
+    if product_key in last_notifications:
+        time_since_last = current_time - last_notifications[product_key]
+        if time_since_last < NOTIFICATION_COOLDOWN:
+            logger.info(f"🔇 Skipping notification for {product['name']} (cooldown: {int(NOTIFICATION_COOLDOWN - time_since_last)}s remaining)")
+            return
+    
+    # Update last notification time
+    last_notifications[product_key] = current_time
     
     # Format current time
-    current_time = datetime.datetime.now().strftime("%H:%M:%S.%f")[:-3] + " PM EST"
+    current_time_str = datetime.datetime.now().strftime("%H:%M:%S.%f")[:-3] + " PM EST"
     
     # Create embed for Discord
     embed = discord.Embed(
-        title="Item Restocked" if status_type == "Restocked" else "New Item Available",
+        title="🔥 Item Restocked" if status_type == "Restocked" else "✨ New Item Available",
         url=product['url'],
         color=discord.Color.green() if status_type == "Restocked" else discord.Color.blue()  # Green or Blue
     )
     
     embed.add_field(
-        name=f"Pokémon TCG: {product['name']}",
+        name=f"🎯 {product['name']}",
         value=f"[View on Pokémon Center]({product['url']})",
         inline=False
     )
     
-    embed.add_field(name="SKU", value=product['sku'], inline=True)
-    embed.add_field(name="Price", value=product['price'], inline=True)
-    embed.add_field(name="Quick Tasks", value="[LightningMobile]", inline=False)
+    embed.add_field(name="🏷️ SKU", value=product['sku'], inline=True)
+    embed.add_field(name="💰 Price", value=product['price'], inline=True)
+    embed.add_field(name="⚡ Status", value="IN STOCK" if product.get('in_stock', True) else "OUT OF STOCK", inline=True)
     
     if product['image_url']:
         embed.set_thumbnail(url=product['image_url'])
     
-    embed.set_footer(text=f"Magma Signal • Pokemon Center • {current_time}")
+    embed.set_footer(text=f"Magma Signal • Pokemon Center • {current_time_str}")
     embed.timestamp = datetime.datetime.now()
     
-    # Send to all channels the bot has access to
+    # Get notification channel ID from environment
+    notification_channel_id = os.getenv('NOTIFICATION_CHANNEL_ID')
+    
     sent = False
-    for guild in bot.guilds:
-        for channel in guild.text_channels:
-            try:
+    
+    # Try to send to specific notification channel first
+    if notification_channel_id:
+        try:
+            channel = bot.get_channel(int(notification_channel_id))
+            if channel:
                 await channel.send(embed=embed)
-                logger.info(f"Successfully sent notification for {product['name']} to {guild.name} - {channel.name}")
+                logger.info(f"✅ Successfully sent notification for {product['name']} to designated channel: {channel.name}")
                 sent = True
-                break  # Send to one channel per guild
-            except Exception as e:
-                logger.debug(f"Could not send to {guild.name} - {channel.name}: {e}")
-                continue
-        
-        if sent:
-            break
+            else:
+                logger.warning(f"⚠️ Could not find channel with ID: {notification_channel_id}")
+        except Exception as e:
+            logger.error(f"❌ Error sending to designated channel {notification_channel_id}: {e}")
+    
+    # Fallback: Send to first available channel if specific channel failed
+    if not sent:
+        logger.info("🔄 Falling back to first available channel...")
+        for guild in bot.guilds:
+            for channel in guild.text_channels:
+                try:
+                    await channel.send(embed=embed)
+                    logger.info(f"✅ Successfully sent notification for {product['name']} to {guild.name} - {channel.name}")
+                    sent = True
+                    break  # Send to one channel per guild
+                except Exception as e:
+                    logger.debug(f"Could not send to {guild.name} - {channel.name}: {e}")
+                    continue
+            
+            if sent:
+                break
     
     if not sent:
-        logger.error(f"Could not send notification for {product['name']} to any channel")
+        logger.error(f"❌ Could not send notification for {product['name']} to any channel")
 
 async def send_status_notification(ctx_or_interaction=None):
     """Send a status notification to Discord"""
@@ -635,78 +672,19 @@ async def send_status_notification(ctx_or_interaction=None):
     
     logger.info("Status notification sent")
 
-# Set up webhook listener for commands
-def process_webhook_message(message):
-    """Process incoming webhook messages for commands"""
-    if message.startswith('!'):
-        command = message.split()[0].lower()
-        if command == '!status':
-            last_command["time"] = time.time()
-            last_command["content"] = "!status"
-            logger.info("Status command received")
-            return True
+# Set up status tracking
+last_command = {"time": 0, "content": ""}
+
+def check_status_command():
+    """Check if a status command was received recently"""
+    global last_command
+    current_time = time.time()
+    
+    # Check if a status command was received in the last 5 seconds
+    if current_time - last_command["time"] < 5 and last_command["content"] == "!status":
+        last_command["time"] = 0  # Reset to prevent repeated processing
+        return True
     return False
-
-def main():
-    """Main function to run the bot"""
-    logger.info("Starting Magma Signal - Pokemon Center Restock Monitor")
-    
-    # Check if webhook URL is set
-    if not DISCORD_WEBHOOK_URL:
-        logger.error("DISCORD_WEBHOOK_URL not set in .env file")
-        return
-    
-    # Check if Discord token is set
-    if not DISCORD_TOKEN:
-        logger.error("DISCORD_TOKEN not set in .env file")
-        return
-    
-    # Send initial status notification
-    send_status_notification()
-    
-    # Start the restock check task in a separate thread
-    restock_thread = threading.Thread(target=check_restocks_task, daemon=True)
-    restock_thread.start()
-    
-    # Run the Discord bot (this will block until the bot is closed)
-    try:
-        bot.run(DISCORD_TOKEN)
-    except Exception as e:
-        logger.error(f"Error running Discord bot: {e}")
-        # If bot fails, just run the restock checker
-        check_restocks_task()
-
-def main():
-    """Main function to run the bot"""
-    logger.info("Starting Magma Signal - Pokemon Center Restock Monitor")
-    
-    # Check if webhook URL is set
-    if not DISCORD_WEBHOOK_URL:
-        logger.error("DISCORD_WEBHOOK_URL not set in .env file")
-        return
-    
-    # Send initial status notification
-    send_status_notification()
-    
-    # Start command listener in a separate thread
-    command_thread = threading.Thread(target=command_listener, daemon=True)
-    command_thread.start()
-    
-    # Start the restock check task
-    check_restocks_task()
-
-def command_listener():
-    """Listen for commands from the console"""
-    logger.info("Command listener started. Type '!status' to get a status update.")
-    
-    while True:
-        try:
-            command = input("Enter command (e.g., !status): ")
-            process_webhook_message(command)
-            time.sleep(0.1)  # Small delay to prevent CPU hogging
-        except Exception as e:
-            logger.error(f"Error in command listener: {e}")
-            time.sleep(1)
 
 if __name__ == "__main__":
     if not DISCORD_TOKEN:
